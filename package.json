@@ -1,0 +1,11 @@
+{
+  "name": "duplicate-remover",
+  "version": "1.0.0",
+  "description": "A tool to remove duplicate entries from datasets.",
+  "main": "duplicate_remover.js",
+  "scripts": {
+    "start": "node duplicate_remover.js"
+  },
+  "author": "[Your Name]",
+  "license": "MIT"
+}
